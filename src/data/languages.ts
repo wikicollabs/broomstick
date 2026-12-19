@@ -74,6 +74,7 @@ export const LANGUAGES: Language[] = [
   { display: 'Tiếng Việt (vi)', code: 'vi', autonym: 'Tiếng Việt', qid: 'Q9199' },
   { display: 'Türkçe (tr)', code: 'tr', autonym: 'Türkçe', qid: 'Q256' },
   { display: 'Twi (tw)', code: 'tw', autonym: 'Twi', qid: 'Q36850' },
+  { display: 'Tyap (kcg)', code: 'kcg', autonym: 'Tyap', qid: 'Q3912765' },
   { display: 'Yorùbá (yo)', code: 'yo', autonym: 'Yorùbá', qid: 'Q34311' },
   { display: 'Čeština (cs)', code: 'cs', autonym: 'Čeština', qid: 'Q9056' },
   { display: 'Ελληνικά (el)', code: 'el', autonym: 'Ελληνικά', qid: 'Q36510' },
